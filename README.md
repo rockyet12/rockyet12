@@ -60,26 +60,6 @@ Me importa el código que se entiende y se mantiene: responsabilidades separadas
   <a href="https://github.com/rockyet12?tab=repositories">Ver todos los repositorios →</a>
 </p>
 
-## Actividad en GitHub
-
-<p align="center">
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rockyet12&theme=github_dark" alt="Resumen de actividad en GitHub" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rockyet12&theme=github_dark" alt="Estadísticas generales" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rockyet12&theme=github_dark" alt="Lenguaje con más commits" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rockyet12&theme=github_dark" alt="Repositorios por lenguaje" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rockyet12&theme=github_dark&utcOffset=-3" alt="Horario productivo" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rockyet12&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
-</p>
-
 ## Contacto
 
 ¿Buscás un desarrollador para sumar a tu equipo o alguien que resuelva un problema concreto?
