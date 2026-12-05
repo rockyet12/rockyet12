@@ -1,52 +1,45 @@
-<h1 align="center">Roque J. Rivas</h1>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:312e81&height=220&section=header&text=Roque%20J.%20Rivas&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20.NET%20%2B%20React&descAlignY=58&descSize=18" alt="Roque J. Rivas" />
+</div>
 
-<h3 align="center">Desarrollador Full Stack · .NET + React · Docente técnico</h3>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%C2%B7+.NET+%2B+React;Docente+t%C3%A9cnico+de+POO+y+Redes;Buenos+Aires%2C+Argentina+%C2%B7+Remoto;Disponibilidad+inmediata" alt="Full Stack Developer" />
+</div>
 
-<p align="center">
-  Buenos Aires, Argentina · Trabajo remoto · Disponibilidad inmediata
-</p>
-
-<p align="center">
+<div align="center">
   <a href="https://rockyet12.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portafolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
+    <img src="https://img.shields.io/badge/Portafolio-Ver_sitio-111827?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Portafolio" />
   </a>
   <a href="https://www.linkedin.com/in/roque-rivas-777-rg">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:junior.rivaset12d1@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Escribirme-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
+  <img src="https://komarev.com/ghpvc/?username=rockyet12&label=Visitas&color=22D3EE&style=for-the-badge" alt="Visitas" />
+</div>
 
----
+<br>
 
-## Perfil
+## ⚡ Sobre mí
 
 Desarrollador **full stack** con base en **C# y .NET** y frontends en **React, Next.js y TypeScript**. Vengo del soporte informático (desde 2020), doy clases de **POO y Redes** en una escuela técnica y construyo aplicaciones con **Clean Architecture**, pruebas automatizadas y despliegues con **CI/CD**.
 
 Me importa el código que se entiende y se mantiene: responsabilidades separadas, reglas de negocio cubiertas con tests y decisiones técnicas que puedo explicar sin vueltas.
 
-## Stack
+## 🛠 Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,nextjs,ts,tailwind,postgres,mysql,docker,git,linux&theme=dark&perline=11" alt="Stack" />
 </p>
 
-## Proyectos destacados
+- **Backend:** C#, .NET (ASP.NET Core, Web API), Entity Framework Core, Clean Architecture, SOLID, xUnit.
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS, GSAP.
+- **Datos:** SQL Server, PostgreSQL, MySQL, SQLite.
+- **DevOps:** Docker, GitHub Actions, Git, CI/CD.
+- **Docencia:** POO con C#/.NET, Redes (Cisco Packet Tracer, Wireshark).
+
+## 🚀 Proyectos destacados
 
 | Proyecto | Qué resuelve | Stack |
 | :-- | :-- | :-- |
@@ -60,13 +53,20 @@ Me importa el código que se entiende y se mantiene: responsabilidades separadas
   <a href="https://github.com/rockyet12?tab=repositories">Ver todos los repositorios →</a>
 </p>
 
-## Contacto
+## 📬 Contacto
 
 ¿Buscás un desarrollador para sumar a tu equipo o alguien que resuelva un problema concreto?
 
-- **Portafolio:** [rockyet12.github.io/portfolio](https://rockyet12.github.io/portfolio/)
-- **LinkedIn:** [roque-rivas-777-rg](https://www.linkedin.com/in/roque-rivas-777-rg)
-- **Email:** [junior.rivaset12d1@gmail.com](mailto:junior.rivaset12d1@gmail.com)
-- **Ubicación:** Buenos Aires, Argentina · Remoto
+<p align="center">
+  <a href="https://rockyet12.github.io/portfolio/"><b>Portafolio</b></a> ·
+  <a href="https://www.linkedin.com/in/roque-rivas-777-rg"><b>LinkedIn</b></a> ·
+  <a href="mailto:junior.rivaset12d1@gmail.com"><b>Email</b></a>
+</p>
 
-<sub>Español nativo · Inglés técnico · Arch Linux + Hyprland</sub>
+<p align="center">
+  <sub>Buenos Aires, Argentina · Remoto · Español nativo · Inglés técnico</sub>
+</p>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:312e81&height=120&section=footer" alt="" />
+</div>
